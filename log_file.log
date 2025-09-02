@@ -1,0 +1,8 @@
+
+[2025-09-02 08:47:08,733][__main__][INFO] Starting the data processing
+[2025-09-02 08:47:08,742][__main__][INFO] Loaded data from file
+[2025-09-02 08:47:08,743][__main__][INFO] Sum for color 'red': 43
+[2025-09-02 08:47:08,744][__main__][INFO] Sum for color 'green': 16
+[2025-09-02 08:47:08,744][__main__][INFO] Sum for color 'yellow': 24
+[2025-09-02 08:47:08,749][__main__][INFO] Created summary DataFrame
+[2025-09-02 08:47:08,759][__main__][INFO] Added data to color_data.db
